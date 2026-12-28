@@ -7,7 +7,7 @@ name = "MicroBin"
 description.en = "Configurable file-sharing and URL shortening web app"
 description.fr = "Partage de fichiers et de raccourcissement d'URL"
 
-version = "2.1.2~ynh1"
+version = "2.2.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -53,14 +53,14 @@ ram.runtime = "50M"
 
     [resources.sources.main]
     in_subdir = false
-    amd64.url = "https://github.com/szabodanika/microbin/releases/download/v2.1.2/microbin-v2.1.2-x86_64-unknown-linux-musl.tar.gz"
-    amd64.sha256 = "b2ec96c798f33aec28ca6dffa90c02ab69113ff135a68029e560622681744bac"
-    arm64.url = "https://github.com/szabodanika/microbin/releases/download/v2.1.2/microbin-v2.1.2-aarch64-unknown-linux-musl.tar.gz"
-    arm64.sha256 = "13f6b4e567e16c245351167a09b50870d69c521507937f2575bb68bedc7012e3"
-    armhf.url = "https://github.com/szabodanika/microbin/releases/download/v2.1.2/microbin-v2.1.2-armv7-unknown-linux-musleabihf.tar.gz"
-    armhf.sha256 = "3995130491f79b839ebb1f684b919c5cfb9dd6aa4bfed6494b2e9fc9e0e4ef56"
-    i386.url = "https://github.com/szabodanika/microbin/releases/download/v2.1.2/microbin-v2.1.2-i686-unknown-linux-musl.tar.gz"
-    i386.sha256 = "9ea39745622f975365c229148cc2ca927eda5c0a605332ccc9b4792d1cac44df"
+    amd64.url = "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-x86_64-unknown-linux-musl.tar.gz"
+    amd64.sha256 = "ac605b805f6d35467200d0448171f2a7bfb68718b29b145470e5bb5121ac9679"
+    arm64.url = "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-aarch64-unknown-linux-musl.tar.gz"
+    arm64.sha256 = "1ed590752acaa6f6e10e78e7df8142aadb3787f707a73c22433770ab3cdb8f39"
+    armhf.url = "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-armv7-unknown-linux-musleabihf.tar.gz"
+    armhf.sha256 = "afcf320c909a7c5a7366cc5eb3b66bbdbaaeecde667e9ae2b0e9dd99e41d00ec"
+    i386.url = "https://github.com/szabodanika/microbin/releases/download/v2.2.0/microbin-v2.2.0-i686-unknown-linux-musl.tar.gz"
+    i386.sha256 = "8570fae37f1d2efc1d4d367a23dbb6d6e74b04ade4b3c6dab59c2ab581439c67"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = ".*-x86_64-unknown-linux-musl.tar.gz"
